@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.AssemblyInfo.cs
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\generic\generic\bin\Debug\net8.0\generic.exe
+C:\Users\USER\Desktop\generic\generic\bin\Debug\net8.0\generic.deps.json
+C:\Users\USER\Desktop\generic\generic\bin\Debug\net8.0\generic.runtimeconfig.json
+C:\Users\USER\Desktop\generic\generic\bin\Debug\net8.0\generic.dll
+C:\Users\USER\Desktop\generic\generic\bin\Debug\net8.0\generic.pdb
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.dll
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\refint\generic.dll
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.pdb
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\generic.genruntimeconfig.cache
+C:\Users\USER\Desktop\generic\generic\obj\Debug\net8.0\ref\generic.dll
